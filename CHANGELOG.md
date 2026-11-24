@@ -1,5 +1,21 @@
 # @read-frog/extension
 
+## 1.62.0
+
+### Minor Changes
+
+- [#2580](https://github.com/mengxi-ream/read-frog/pull/2580) [`bc7e1c2`](https://github.com/mengxi-ream/read-frog/commit/bc7e1c25055ff590949b28f33a16c3d6fce6c80b) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - feat(options): add a Usage page with your plan and AI quota, and open settings on Preference
+  
+  Settings now has a Usage page, first in the sidebar. It shows your account and plan, your Built-in AI quota and your AI subtitles quota in one place. Pro and Ultra subscribers get a Manage subscription button. A free account gets an Upgrade button, and someone not logged in gets a Log in button with a note that logging in gives free AI quota every week. The quota sections on the API Providers and Video Subtitles pages moved here. With video subtitles turned off in simple mode, the page leaves out the AI subtitles quota. Opening settings now lands on Preference instead of API Providers.
+
+- [#2578](https://github.com/mengxi-ream/read-frog/pull/2578) [`2f8e5ae`](https://github.com/mengxi-ream/read-frog/commit/2f8e5ae53152bcb161a4fd7bdf904f9fadf7c3a5) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - feat(options): add simple mode to turn off the features you don't use
+  
+  A new Simple mode page under Advanced in the options has a switch for each feature: Custom AI Actions, Page Translation (and its Hover translation), Video Subtitles, Input Translation, Floating Button, Selection Toolbar (and its Word annotation, Selection translation with Note suggestions, and Speak), Context Menu, Translation Hub and Glossary. A feature you turn off is as if it weren't installed: it no longer shows on web pages and its shortcuts do nothing. Its settings are kept, so turning it back on brings everything back as it was. Its pages leave the options sidebar, except the Custom AI Actions page and Page Translation's pages. Page Translation's pages stay because selection translation, input translation and the Translation Hub use its prompts, translation queue and cache. The popup has a new Simple mode button at the top that opens the same switches. With Page Translation off, the popup hides its page translation controls, and the context menu has no item to translate the page. A click on the floating button, when it is set to translate the page, then shows a message beside it that Page Translation is turned off in Simple mode, with a button that goes to its switch. A message beside a button near the edge of the page, such as the floating button's, no longer shrinks to a narrow column. With Custom AI Actions off, the selection toolbar, its ⋮ menu and the context menu no longer show AI actions, and on the Shortcuts page their keys show a Turn on link. The ⋮ button in the selection toolbar now only shows when its menu has something in it. The Enable switches at the top of the feature pages are gone, because Simple mode has them now, and a link to turn a feature on, such as on the Shortcuts page, goes to its switch there. The hide menus of the selection toolbar and the floating button now also name Options → Simple mode as a place to turn them back on. Turning off the whole selection toolbar, here or by hiding it on all sites, now also turns off its shortcuts; hiding it until reload or on one site keeps them. The popup no longer has its own Discord and blog buttons: What's New is now the first item under More, with a dot when there is a post you haven't read, and Discord is still under More.
+
+### Patch Changes
+
+- [#2582](https://github.com/mengxi-ream/read-frog/pull/2582) [`a8a660c`](https://github.com/mengxi-ream/read-frog/commit/a8a660cf478d793c497f6833ff243669c075386e) Thanks [@ananaBMaster](https://github.com/ananaBMaster)! - fix(hover-translation): a click or another key while the hover translation key is held now cancels it on every page, so Ctrl+clicking a link or card, or pressing Ctrl+A, no longer translates the paragraph under the pointer
+
 ## 1.61.2
 
 ### Patch Changes
